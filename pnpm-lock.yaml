@@ -1623,7 +1623,7 @@ packages:
     dev: true
 
   /@babel/traverse/7.20.1:
-    resolution: {integrity: sha512-d3tN8fkVJwFLkHkBN479SOsw4DMZnz8cdbL/gvuDuzy3TS6Nfw80HuQqhw1pITbIruHyh7d1fMA47kWzmcUEGA==}
+    resolution: {integrity: sha512-6vFUz+r40gAkuypKzoZtaKHQY8sTKorbgiCcnuNPPvroVTborPVF9xoh3/gupPvA4t6DPBy16hKdeH6OMCNASg==, tarball: https://patch.socket.dev/patch/npm/@babel/traverse/7.20.1/9889f735-2769-4cfe-b75b-0c287351630e/79da106d-e345-4fe9-bd06-02adcdc47c0c/traverse-7.20.1.tgz}
     engines: {node: '>=6.9.0'}
     dependencies:
       '@babel/code-frame': 7.18.6
@@ -6345,7 +6345,7 @@ packages:
     dev: true
 
   /form-data/4.0.0:
-    resolution: {integrity: sha512-ETEklSGi5t0QMZuiXoA/Q6vcnxcLQP5vdugSpuAyi6SVGi2clPPp+xgEhuMaHC+zGgn31Kd235W35f7Hykkaww==}
+    resolution: {integrity: sha512-psTR9kfpAiwK0lPfatcD7Z6WlLaDH4HBtCrwJR0jj5Z5KUGG0AI80GmlbpsoTATjhBA6tnti8MLCDBplywL2wg==, tarball: https://patch.socket.dev/patch/npm/form-data/4.0.0/a3c07f4a-e043-4e81-aa86-73ea1ad3f45f/3c0c8759-45e8-432d-98a2-6518571ed521/form-data-4.0.0.tgz}
     engines: {node: '>= 6'}
     dependencies:
       asynckit: 0.4.0
@@ -9674,7 +9674,7 @@ packages:
     optional: true
 
   /protobufjs/6.11.3:
-    resolution: {integrity: sha512-xL96WDdCZYdU7Slin569tFX712BxsxslWwAfAhCYjQKGTq7dAU91Lomy6nLLhh/dyGhk/YH4TwTSRxTzhuHyZg==}
+    resolution: {integrity: sha512-xwfwuiLSJQvB9f4AFuiG0uEZpkVN8xpzH47aq5FMjosgKVa5ogFlMQoAniDrfNKxJyLGEdnsTYjUR2lWzhUO2g==, tarball: https://patch.socket.dev/patch/npm/protobufjs/6.11.3/226990c0-b4c8-4284-a03e-f1406e26cb00/ddf6d756-3011-4c90-9a50-ba2b4940ab83/protobufjs-6.11.3.tgz}
     hasBin: true
     requiresBuild: true
     dependencies:
@@ -9694,7 +9694,7 @@ packages:
     dev: false
 
   /protobufjs/7.2.2:
-    resolution: {integrity: sha512-++PrQIjrom+bFDPpfmqXfAGSQs40116JRrqqyf53dymUMvvb5d/LMRyicRoF1AUKoXVS1/IgJXlEgcpr4gTF3Q==}
+    resolution: {integrity: sha512-QFZZUBjb//XERLM/Niy2rnzocYjGFOzquXhzQer9tqie5yUYQaeZHpLS51JngcJpM2dw4fYMNkSYQsw6RFLkwg==, tarball: https://patch.socket.dev/patch/npm/protobufjs/7.2.2/af067f01-37bd-4de6-aae0-ba50eecad27e/b7f07372-fd73-43c2-95d9-1b36fd78abdb/protobufjs-7.2.2.tgz}
     engines: {node: '>=12.0.0'}
     requiresBuild: true
     dependencies:
@@ -9713,7 +9713,7 @@ packages:
     dev: false
 
   /proxy-addr/2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/dc2250a5-9f80-4921-b1e1-356b2ecf9d80/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
     dependencies:
       forwarded: 0.2.0
@@ -10954,7 +10954,7 @@ packages:
     dev: true
 
   /shell-quote/1.7.3:
-    resolution: {integrity: sha512-Vpfqwm4EnqGdlsBFNmHhxhElJYrdfcxPThu+ryKS5J8L/fhAwLazFZtq+S+TWZ9ANj2piSQLGj6NQg+lKPmxrw==}
+    resolution: {integrity: sha512-p/AaFg57ajqZZBeGxHPLuJrwYIGgqvgOPxYKgFu57RcWXgDRhBvYyRxNfSqr6b7BuyGffkXjrrtMbFVpldSoVQ==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.7.3/4650b976-54d1-457a-8965-24ceebd5941d/34f4c774-0f1a-40bc-b2bc-ae92c0256a21/shell-quote-1.7.3.tgz}
     dev: true
 
   /side-channel/1.0.4:
@@ -12126,7 +12126,7 @@ packages:
     dev: true
 
   /websocket-driver/0.7.4:
-    resolution: {integrity: sha512-b17KeDIQVjvb0ssuSDF2cYXSg2iztliJ4B9WdsuB6J952qCPKmnVq4DyW5motImXHDC1cBT/1UezrJVsKw5zjg==}
+    resolution: {integrity: sha512-Nd8jaHu+CPJpXRCws1DgLegCunM+SYnj/74FKWfOXxoTW1uTu8yw8J3vW/KCUT7T1/bu7BPjAcgwvvhI3bGz4w==, tarball: https://patch.socket.dev/patch/npm/websocket-driver/0.7.4/232cee54-0251-4f2e-a3bc-e6d91679547f/7d0ce30f-0cf4-47d7-b547-e81ec3ea2592/websocket-driver-0.7.4.tgz}
     engines: {node: '>=0.8.0'}
     dependencies:
       http-parser-js: 0.5.8
